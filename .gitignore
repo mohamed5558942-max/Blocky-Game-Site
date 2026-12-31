@@ -1,0 +1,33 @@
+# Blocky Game Site — .gitignore
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment / secrets
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Backups
+*.backup-*
+*-backup-*/
+backup*/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
